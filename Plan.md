@@ -12,7 +12,7 @@
 
 ### Hemant
 - [ ] Finalize organism choice (**C. elegans**)  
-- [ ] Set up GitHub repository  
+- [x] Set up GitHub repository  
 - [ ] Review Evolutionary Algorithms ([Evolution-1](Evolution-1.pdf), [Evolution-2](Evolution-2.pdf))  
 - [ ] Summarize key points from genetic algorithms & evolution lectures ([Coevolution-1](Coevolution-1.pdf), [Coevolution2](Coevolution2.pdf))
 
